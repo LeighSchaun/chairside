@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b1f3a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Chairside: book massage, nails and hair</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>Chairside</header>
+
+<main id="app"></main>
+<nav><a href="#book"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>Book</a><a href="#mine"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>My bookings</a><a href="#pro"><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zM4 21c1-8 15-8 16 0"/></svg>Beautician</a></nav>
+<dialog id="dlg">
+  <form id="bookForm">
+    <h2>Request this time</h2>
+    <p id="summary"></p>
+    <label>Your name<input name="name" required></label>
+    <label>Cellphone number<input name="phone" type="tel" required minlength="9"></label>
+    <label>Note for your beautician (optional)<input name="note"></label>
+    <button>Send booking request</button>
+    <button type="button" class="quiet" data-act="close">Cancel</button>
+  </form>
+</dialog>
+<p id="toast" role="status"></p>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');</script>
+</body>
+</html>
